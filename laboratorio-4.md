@@ -51,12 +51,17 @@ La estructura general se organizó utilizando una máquina de estados.
 4. Maquina de estados 
 
 MENU: Selección de modo
+
 GAME: Ejecución del juego
+
 PAUSE: Pausa temporal
+
 GAME OVER: Finalización de partida
 
 
-4. Modos de Juego
+
+5. Modos de Juego
+
 * Clásico
 La dificultad aumenta progresivamente mientras el jugador evita obstáculos.
 
@@ -72,7 +77,8 @@ más obstáculos,
 sistema de disparos.
 
 
-5. Resultados
+6. Resultados
+
 Se logró desarrollar un videojuego completamente funcional utilizando ESP32 y MicroPython.
 El sistema integró correctamente:
 
