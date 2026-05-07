@@ -1,5 +1,4 @@
 Introducción
-
 DODGER es un videojuego desarrollado en MicroPython utilizando un ESP32 y una pantalla OLED SSD1306. El proyecto fue realizado con el objetivo de aplicar conceptos de electrónica digital y programación embebida, integrando periféricos, control en tiempo real y manejo de eventos.
 
 El jugador controla un personaje que debe esquivar obstáculos generados aleatoriamente mientras la dificultad aumenta progresivamente.
@@ -20,7 +19,6 @@ Aplicar programación no bloqueante en tiempo real.
 
 
 Arquitectura del Sistema
-
 El sistema está compuesto por:
 
 * ESP32
@@ -28,14 +26,11 @@ El sistema está compuesto por:
 * Pulsadores
 * Buzzer
 * LED
-
 La interacción entre estos elementos permite ejecutar el videojuego y mostrar información en tiempo real.
 
 
 Descripción del Software
-
 El software fue desarrollado en MicroPython utilizando programación modular.
-
 El programa se divide en:
 
 configuración de hardware,
@@ -59,26 +54,20 @@ GAME OVER | Finalización de partida
 
 Modos de Juego
 Clásico
-
 La dificultad aumenta progresivamente mientras el jugador evita obstáculos.
 
 Tiempo
-
 El jugador debe sobrevivir durante 60 segundos.
 
 Hardcore
-
 Incluye:
-
 mayor velocidad,
 más obstáculos,
 sistema de disparos.
 
 
 Resultados
-
 Se logró desarrollar un videojuego completamente funcional utilizando ESP32 y MicroPython.
-
 El sistema integró correctamente:
 
 entradas digitales,
