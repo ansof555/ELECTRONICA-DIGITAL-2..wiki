@@ -31,7 +31,7 @@ El sistema está compuesto por:
 La interacción entre estos elementos permite ejecutar el videojuego y mostrar información en tiempo real.
 
 
-3. Descripción del Software
+4. Descripción del Software
 
 El software fue desarrollado en MicroPython utilizando programación modular.
 
@@ -48,7 +48,7 @@ El programa se divide en:
 La estructura general se organizó utilizando una máquina de estados.
 
 
-4. Maquina de estados 
+5. Maquina de estados 
 
 MENU: Selección de modo
 
@@ -60,7 +60,7 @@ GAME OVER: Finalización de partida
 
 
 
-5. Modos de Juego
+6. Modos de Juego
 
 * Clásico
 La dificultad aumenta progresivamente mientras el jugador evita obstáculos.
@@ -77,7 +77,7 @@ más obstáculos,
 sistema de disparos.
 
 
-6. Resultados
+7. Resultados
 
 Se logró desarrollar un videojuego completamente funcional utilizando ESP32 y MicroPython.
 El sistema integró correctamente:
